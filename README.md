@@ -1,23 +1,19 @@
 # Hi there, I'm Chamudi Erangi 👋
 
-- 🎓 BICT Undergraduate @ University of Sri Jayewardenepura
-- 💻 Passionate about software development, mobile/web solutions & tech management
-- 🌱 Constantly learning and exploring new technologies
-- 💬 Ask me about: Java, C, C#, .NET, Python, Android & Git
+- 🎓 **Education:** BICT Undergraduate @ University of Sri Jayewardenepura
+- 💻 **Focus:** Software Development, Mobile & Web Solutions, Tech Management
+- 🌱 **Learning:** Exploring modern frameworks and cloud tools
+- 💬 **Ask me about:** Java, C, C#, .NET, Python, Android & Git
 
 ---
 
 ### 🛠️ Languages & Technologies
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+**Languages & Frameworks:**  
+`Java` • `C` • `C#` • `.NET` • `Python` • `JavaScript` • `Android`
+
+**Tools & Platforms:**  
+`Git` • `GitHub` • `Firebase`
 
 ---
 
@@ -29,6 +25,7 @@
 ---
 
 ### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chamudi%20Erangi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chamudi-erangi-0337b8383/)
-[![Facebook](https://img.shields.io/badge/Facebook-Chamudi%20Erangi-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/profile.php?id=61575510746368)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94778107543)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chamudi-erangi-0337b8383/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://web.facebook.com/profile.php?id=61575510746368)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/94778107543)
